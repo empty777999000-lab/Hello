@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>USDT Staking - BSC Testnet</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+</head>
+<body>
+<div class="box">
+<h2>USDT Staking (BSC Testnet)</h2>
+
+<button id="connectBtn">Connect Wallet</button>
+<p id="wallet">Not connected</p>
+
+<div class="card">
+<p>Your USDT Balance : <span id="balance">0</span></p>
+<p>Your Staked : <span id="staked">0</span> USDT</p>
+<p>Your Reward : <span id="reward">0</span> USDT</p>
+</div>
+
+<p class="info">
+Minimum stake : 1 USDT <br>
+Daily reward : 10% per day
+</p>
+
+<input type="number" id="amount" placeholder="Amount (USDT)">
+<button onclick="stake()">Approve & Stake</button>
+<button onclick="claim()">Claim</button>
+<button onclick="unstake()">Unstake</button>
+
+<p id="status"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

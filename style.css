@@ -1,0 +1,38 @@
+body{
+background:#0f172a;
+font-family:Arial, sans-serif;
+color:white;
+}
+.box{
+max-width:420px;
+margin:60px auto;
+background:#020617;
+padding:20px;
+border-radius:12px;
+text-align:center;
+}
+button{
+padding:10px 16px;
+margin:6px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+input{
+width:90%;
+padding:10px;
+border-radius:6px;
+border:none;
+margin-top:10px;
+}
+.card{
+background:#020617;
+border:1px solid #1e293b;
+padding:12px;
+border-radius:8px;
+margin-top:10px;
+}
+.info{
+margin-top:10px;
+color:#cbd5f5;
+}
